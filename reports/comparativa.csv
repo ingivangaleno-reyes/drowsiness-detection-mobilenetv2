@@ -1,0 +1,2 @@
+experimento,n,alpha,fine_tune,epochs_head,folds,acc,recall_somn,precision_somn,f1,auc,acc_min_fold,acc_max_fold
+exp01_mobilenetv2,20,1.0,False,15,4,0.45,0.111,0.25,0.154,0.263,0.4,0.5

@@ -1,0 +1,10 @@
+cd entrega_raspberry
+
+python3 -m venv venv
+source venv/bin/activate
+
+pip install -r requirements.txt
+
+python3 predict.py test_images/no_somnoliento.png
+
+python3 predict.py test_images/somnoliento.png
